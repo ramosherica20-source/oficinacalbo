@@ -7,7 +7,7 @@ render = function () {
   if (!p) return showHome();
   $('#pageTitle').textContent = p.name || 'Novo projeto';
   $('#subtitle').textContent = p.environment || 'Ambiente sem nome';
-  $('#tabs').innerHTML = [['dados','Cliente'],['medidas','Medições'],['planta','Planta 2D'],['visao3d','Visão 3D'],['croqui','Croqui'],['pecas','Peças'],['materiais','Materiais'],['resumo','Orçamento']]
+  $('#tabs').innerHTML = [['dados','Cliente'],['medidas','Medições'],['planta','Planta 2D'],['modulos','Módulos'],['visao3d','Visão 3D'],['croqui','Croqui'],['pecas','Peças'],['materiais','Materiais'],['resumo','Orçamento']]
     .map(([id,name]) => `<button data-tab="${id}" class="${tab===id?'active':''}">${name}</button>`).join('');
   $('#panel').innerHTML = renderSketch(p);
   bindSketch(p);
